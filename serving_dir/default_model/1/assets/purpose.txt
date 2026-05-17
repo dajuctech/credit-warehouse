@@ -1,0 +1,14 @@
+moving
+car
+credit_card
+debt_consolidation
+other
+home_improvement
+wedding
+renewable_energy
+small_business
+house
+major_purchase
+medical
+vacation
+educational

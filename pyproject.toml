@@ -1,0 +1,18 @@
+[project]
+name = "credit-warehouse"
+version = "0.1.0"
+description = "Module 03 credit-risk data warehouse + BigQuery ML on Lending Club"
+requires-python = "==3.13.*"
+dependencies = [
+    "db-dtypes>=1.6.0",
+    "google-cloud-bigquery>=3.41.0",
+    "google-cloud-storage>=3.9.0",
+    "pandas>=2.3.3",
+    "pyarrow>=21.0.0",
+    "requests>=2.32.5",
+]
+
+# Declare this project as its own workspace root so uv doesn't
+# attach it to a parent pyproject.toml further up the tree.
+[tool.uv.workspace]
+members = []

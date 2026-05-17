@@ -1,0 +1,63 @@
+{
+  "outputs": {
+    "default_flag_logits": {
+      "output_tensor_name": "Add:0"
+    }
+  },
+  "inputs": {
+    "annual_inc": {
+      "input_tensor_name": "annual_inc:0",
+      "encoding": "identity",
+      "modality": "numeric"
+    },
+    "delinq_2yrs": {
+      "input_tensor_name": "delinq_2yrs:0",
+      "encoding": "identity",
+      "modality": "numeric"
+    },
+    "dti": {
+      "input_tensor_name": "dti:0",
+      "encoding": "identity",
+      "modality": "numeric"
+    },
+    "int_rate": {
+      "input_tensor_name": "int_rate:0",
+      "encoding": "identity",
+      "modality": "numeric"
+    },
+    "loan_amnt": {
+      "input_tensor_name": "loan_amnt:0",
+      "encoding": "identity",
+      "modality": "numeric"
+    },
+    "emp_length": {
+      "input_tensor_name": "emp_length:0",
+      "encoding": "identity",
+      "modality": "numeric"
+    },
+    "grade": {
+      "input_tensor_name": "grade:0",
+      "encoding": "identity",
+      "modality": "numeric"
+    },
+    "home_ownership": {
+      "input_tensor_name": "home_ownership:0",
+      "encoding": "identity",
+      "modality": "numeric"
+    },
+    "purpose": {
+      "input_tensor_name": "purpose:0",
+      "encoding": "identity",
+      "modality": "numeric"
+    },
+    "sub_grade": {
+      "input_tensor_name": "sub_grade:0",
+      "encoding": "identity",
+      "modality": "numeric"
+    }
+  },
+  "framework": "Tensorflow",
+  "tags": [
+    "explainable_ai_sdk"
+  ]
+}
